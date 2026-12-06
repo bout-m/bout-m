@@ -98,10 +98,10 @@ I'm **Mustapha Boutaramt**, a passionate **Junior Full-Stack Developer** and **S
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<!-- <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=bout-m&show_icons=true&theme=tokyonight&hide_border=true" alt="Mustapha's GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bout-m&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</div>
+</div> -->
 
 ---
 
