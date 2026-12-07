@@ -90,9 +90,7 @@ I'm **Mustapha Boutaramt**, a passionate **Junior Full-Stack Developer** and **S
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Gestion-RH-backend**](https://github.com/bout-m/Gestion-RH-backend) | Full-featured HR Management REST API supporting divisions, services, cadres, grades, employee records, notations, echelon/grade promotions, analytics dashboard, and AI chat integration. | `Laravel 12` `PHP` `Sanctum` `Vite` `Tailwind CSS` |
-| [**Gestion-RH-frontend**](https://github.com/bout-m/Gestion-RH-frontend) | Single-page HR Management web client featuring routing, API integration, and interactive data visualizations paired with the Laravel backend. | `React 19` `React Router` `Axios` `Recharts` |
-| [**Anthéor Paris**](https://github.com/bout-m/test) | Responsive showcase website crafted with clean layout structure and custom styling. | `HTML5` `CSS3` |
+| [**Babouches Boutaramt**](https://github.com/bout-m/babouches-site) ([Live Demo](https://bout-m.github.io/babouches-site/)) | Multilingual (AR/FR/EN) e-commerce showcase & catalogue website for traditional handmade Moroccan babouches in Tafraout, featuring live Google Sheets inventory sync, interactive product lightbox, category filtering, and direct WhatsApp ordering. | `HTML5` `CSS3` `JavaScript` `Google Sheets` |
 
 ---
 
