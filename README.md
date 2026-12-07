@@ -93,6 +93,7 @@ I'm **Mustapha Boutaramt**, a passionate **Junior Full-Stack Developer** and **S
 | [**Babouches Boutaramt**](https://github.com/bout-m/babouches-site) ([Live Demo](https://bout-m.github.io/babouches-site/)) | Multilingual (AR/FR/EN) e-commerce showcase & catalogue website for traditional handmade Moroccan babouches in Tafraout, featuring live Google Sheets inventory sync, interactive product lightbox, category filtering, and direct WhatsApp ordering. | `HTML5` `CSS3` `JavaScript` `Google Sheets` |
 | [**WEC Store**](https://github.com/bout-m/wec-store) | Modern e-commerce & product management web platform with live search, price filtering, vendor dashboard with stock analytics, bcrypt authentication, and PDO MySQL security. | `PHP` `MySQL` `PDO` `HTML5` `CSS3` `JavaScript` |
 | [**PersooBrand**](https://github.com/bout-m/PersooBrand) ([Live Demo](https://bout-m.github.io/PersooBrand/)) | Personal branding agency website featuring an interactive 3D Spline hero, GSAP & AOS animations, multi-page service showcase, and a PHP/MySQL contact form. | `HTML5` `CSS3` `JavaScript` `GSAP` `Spline` `PHP` |
+| [**Smart Security System**](https://github.com/bout-m/smart-security-system) | Containerized AI facial recognition & intrusion detection system (PFE) with real-time OpenCV/dlib matching, Telegram photo alerts, and a PHP/MySQL monitoring dashboard. | `Python` `OpenCV` `Docker` `PHP` `MySQL` `Telegram API` |
 
 ---
 
