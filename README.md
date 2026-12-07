@@ -95,6 +95,7 @@ I'm **Mustapha Boutaramt**, a passionate **Junior Full-Stack Developer** and **S
 | [**PersooBrand**](https://github.com/bout-m/PersooBrand) ([Live Demo](https://bout-m.github.io/PersooBrand/)) | Personal branding agency website featuring an interactive 3D Spline hero, GSAP & AOS animations, multi-page service showcase, and a PHP/MySQL contact form. | `HTML5` `CSS3` `JavaScript` `GSAP` `Spline` `PHP` |
 | [**Smart Security System**](https://github.com/bout-m/smart-security-system) | Containerized AI facial recognition & intrusion detection system (PFE) with real-time OpenCV/dlib matching, Telegram photo alerts, and a PHP/MySQL monitoring dashboard. | `Python` `OpenCV` `Docker` `PHP` `MySQL` `Telegram API` |
 | [**Trading Landing Page**](https://github.com/bout-m/trading-landing-page) ([Live Demo](https://bout-m.github.io/trading-landing-page/)) | Responsive conversion landing page with CSS keyframe animations, multi-breakpoint mobile support, and direct Telegram community CTA links. | `HTML5` `CSS3` |
+| [**Gestion RH**](https://github.com/bout-m/Gestion_RH) | Full-stack HR Management System (PFA) combining a Laravel 12 REST API (Sanctum auth, divisions, employees, notations, echelon/grade promotions, AI chat) and a React 19 dashboard client. | `Laravel 12` `React 19` `MySQL` `Sanctum` `Recharts` |
 
 ---
 
